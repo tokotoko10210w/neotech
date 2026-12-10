@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="კამერის ილუსტრაცია">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f8fbff"/><stop offset="1" stop-color="#dce5ef"/></linearGradient><radialGradient id="lens"><stop stop-color="#071426"/><stop offset=".5" stop-color="#1a4968"/><stop offset=".8" stop-color="#101f31"/><stop offset="1" stop-color="#8294a7"/></radialGradient></defs>
+  <rect width="640" height="420" rx="24" fill="#f1f5f9"/>
+  <g transform="translate(145 90)">
+    <path d="M90 95 45 190h56l28-78z" fill="#899caf"/>
+    <path d="M77 188h205q32 0 39 28l-9 26H61l-14-22q2-24 30-32" fill="#aebdcc"/>
+    <rect x="82" y="45" width="280" height="185" rx="45" fill="url(#g)" stroke="#aebdcc" stroke-width="8"/>
+    <circle cx="192" cy="135" r="75" fill="#31465b"/><circle cx="192" cy="135" r="60" fill="url(#lens)"/>
+    <circle cx="171" cy="113" r="12" fill="#78dbe8" opacity=".8"/><circle cx="218" cy="160" r="7" fill="#fff" opacity=".45"/>
+    <circle cx="314" cy="147" r="12" fill="#1a3e5d" stroke="#8ba0b5" stroke-width="7"/>
+    <text x="292" y="210" fill="#52687e" font-family="Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle">CAMERA</text>
+  </g>
+  <text x="320" y="365" fill="#8798aa" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" letter-spacing="4">PRODUCT IMAGE</text>
+</svg>
